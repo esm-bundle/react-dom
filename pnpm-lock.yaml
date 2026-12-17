@@ -4,7 +4,7 @@ specifiers:
   '@babel/core': 7.29.20
   '@babel/preset-env': 7.29.20
   '@rollup/plugin-babel': 7.2.1
-  '@rollup/plugin-commonjs': 29.0.3
+  '@rollup/plugin-commonjs': 29.1.2
   '@rollup/plugin-node-resolve': 16.0.3
   '@rollup/plugin-replace': 6.0.3
   axios: 1.20.0
@@ -29,7 +29,7 @@ devDependencies:
   '@babel/core': 7.29.20
   '@babel/preset-env': 7.29.20_@babel+core@7.29.20
   '@rollup/plugin-babel': 7.2.1_66lnkgsccjls3m3cdghu6omgri
-  '@rollup/plugin-commonjs': 29.0.3_rollup@2.80.0
+  '@rollup/plugin-commonjs': 29.1.2_rollup@2.80.0
   '@rollup/plugin-node-resolve': 16.0.3_rollup@2.80.0
   '@rollup/plugin-replace': 6.0.3_rollup@2.80.0
   axios: 1.20.0
@@ -1545,22 +1545,22 @@ packages:
       - supports-color
     dev: true
 
-  /@rollup/plugin-commonjs/29.0.3_rollup@2.80.0:
-    resolution: {integrity: sha512-ZaOxZceP7SOUW7Lqw5IRVweSQYWaeIPnXIGLiB690EBA3FGJTO40EEr2L5yZplJWsgTCogILRSpcAe7+U0Otdg==}
+  /@rollup/plugin-commonjs/29.1.2_rollup@2.80.0:
+    resolution: {integrity: sha512-O2DAV5xoOIL2hufphHYOF0rvp08TE3EJ0sxSlBBU1Phmz1t6i6yMVkGEKrH3Yni/6Yu7T/qBkcmD0MWhVb2Kbg==}
     engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
-      rollup: ^2.68.0||^3.0.0||^4.0.0
+      rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
     dependencies:
-      '@rollup/pluginutils': 5.0.1_rollup@2.80.0
+      '@rollup/pluginutils': 5.6.1_rollup@2.80.0
       commondir: 1.0.1
       estree-walker: 2.0.2
-      fdir: 6.5.0_picomatch@4.0.3
+      fdir: 6.5.0_picomatch@4.0.7
       is-reference: 1.2.1
       magic-string: 0.30.5
-      picomatch: 4.0.3
+      picomatch: 4.0.7
       rollup: 2.80.0
     dev: true
 
@@ -2460,7 +2460,7 @@ packages:
       fast-string-width: 3.0.2
     dev: true
 
-  /fdir/6.5.0_picomatch@4.0.3:
+  /fdir/6.5.0_picomatch@4.0.7:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
     engines: {node: '>=12.0.0'}
     peerDependencies:
@@ -2469,7 +2469,7 @@ packages:
       picomatch:
         optional: true
     dependencies:
-      picomatch: 4.0.3
+      picomatch: 4.0.7
     dev: true
 
   /fill-range/7.0.1:
@@ -3484,11 +3484,6 @@ packages:
     engines: {node: '>=12'}
     dev: true
 
-  /picomatch/4.0.3:
-    resolution: {integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==}
-    engines: {node: '>=12'}
-    dev: true
-
   /picomatch/4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
@@ -4075,8 +4070,8 @@ packages:
     resolution: {integrity: sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==}
     engines: {node: '>=12.0.0'}
     dependencies:
-      fdir: 6.5.0_picomatch@4.0.3
-      picomatch: 4.0.3
+      fdir: 6.5.0_picomatch@4.0.7
+      picomatch: 4.0.7
     dev: true
 
   /tmp/0.2.1:
