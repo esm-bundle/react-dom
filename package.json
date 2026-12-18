@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/esm-bundle/react-dom#readme",
   "devDependencies": {
-    "@babel/core": "7.29.20",
+    "@babel/core": "7.29.21",
     "@babel/preset-env": "7.29.20",
     "@rollup/plugin-babel": "7.2.1",
     "@rollup/plugin-commonjs": "29.1.2",
