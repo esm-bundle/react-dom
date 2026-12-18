@@ -6,7 +6,7 @@ specifiers:
   '@rollup/plugin-babel': 7.2.1
   '@rollup/plugin-commonjs': 29.1.2
   '@rollup/plugin-node-resolve': 16.1.0
-  '@rollup/plugin-replace': 6.0.3
+  '@rollup/plugin-replace': 6.1.0
   axios: 1.20.0
   chai: 4.3.4
   concurrently: 9.2.5
@@ -31,7 +31,7 @@ devDependencies:
   '@rollup/plugin-babel': 7.2.1_66lnkgsccjls3m3cdghu6omgri
   '@rollup/plugin-commonjs': 29.1.2_rollup@2.80.0
   '@rollup/plugin-node-resolve': 16.1.0_rollup@2.80.0
-  '@rollup/plugin-replace': 6.0.3_rollup@2.80.0
+  '@rollup/plugin-replace': 6.1.0_rollup@2.80.0
   axios: 1.20.0
   chai: 4.3.4
   concurrently: 9.2.5
@@ -1581,32 +1581,17 @@ packages:
       rollup: 2.80.0
     dev: true
 
-  /@rollup/plugin-replace/6.0.3_rollup@2.80.0:
-    resolution: {integrity: sha512-J4RZarRvQAm5IF0/LwUUg+obsm+xZhYnbMXmXROyoSE1ATJe3oXSb9L5MMppdxP2ylNSjv6zFBwKYjcKMucVfA==}
+  /@rollup/plugin-replace/6.1.0_rollup@2.80.0:
+    resolution: {integrity: sha512-u9ZL8+PvVzmxNooC718/aVLgjfO6tNFvkeyN22WALuvhLZfjlhG98dd9adKpUkQ3mWkxzZT2g8irRwf2Mk9dhA==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
     dependencies:
-      '@rollup/pluginutils': 5.0.1_rollup@2.80.0
+      '@rollup/pluginutils': 5.6.1_rollup@2.80.0
       magic-string: 0.30.5
-      rollup: 2.80.0
-    dev: true
-
-  /@rollup/pluginutils/5.0.1_rollup@2.80.0:
-    resolution: {integrity: sha512-4HaCVEXXuObvcPUaUlLt4faHYHCeQOOWNj8NKFGaRSrw3ZLD0TWeAFZicV9vXjnE2nkNuaVTfTuwAnjR+6uc9A==}
-    engines: {node: '>=14.0.0'}
-    peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0
-    peerDependenciesMeta:
-      rollup:
-        optional: true
-    dependencies:
-      '@types/estree': 1.0.0
-      estree-walker: 2.0.2
-      picomatch: 2.3.1
       rollup: 2.80.0
     dev: true
 
